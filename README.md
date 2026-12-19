@@ -4,7 +4,7 @@ Your phone as an expressive MIDI controller. Tilt it, twist it, shake it, turn i
 
 By **L'Cronx**. Licence: [PolyForm Noncommercial 1.0.0](LICENSE).
 
-**Status:** 0.1.14 (pre-release). Bluetooth MIDI tested on an Akai Force (3.9.1) with an Android phone, 2026-12-19.
+**Status:** 0.1.14. Fully tested on an Akai Force (3.9.1) with an Android phone, 2026-12-19.
 
 **Contents**
 
