@@ -6,6 +6,21 @@ By **L'Cronx**. Licence: [PolyForm Noncommercial 1.0.0](LICENSE).
 
 **Status:** 0.1.14. Fully tested on an Akai Force (3.9.1) with an Android phone, 2026-12-19.
 
+<p>
+<img src="img/01-main.jpg" width="19%" alt="Main screen with a L'Cronx plugin preset">
+<img src="img/03-motion.jpg" width="19%" alt="MOTION: every movement with its ON / OFF button">
+<img src="img/04-sensors.jpg" width="19%" alt="SENSORS: every movement live">
+<img src="img/05-presets-lcronx.jpg" width="19%" alt="PRESETS: L'Cronx plugin presets">
+<img src="img/10-connect.jpg" width="19%" alt="CONNECT: Bluetooth MIDI">
+</p>
+<p>
+<img src="img/02-edit.jpg" width="19%" alt="EDIT: move and resize controls">
+<img src="img/06-presets-live.jpg" width="19%" alt="PRESETS: live">
+<img src="img/07-presets-xy.jpg" width="19%" alt="PRESETS: pads and XY">
+<img src="img/08-presets-compass.jpg" width="19%" alt="PRESETS: shake and compass">
+<img src="img/09-presets-filter.jpg" width="19%" alt="PRESETS: filter">
+</p>
+
 **Contents**
 
 1. [What you need](#1-what-you-need)
