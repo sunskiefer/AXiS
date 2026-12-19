@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.15
+- AXiS has its own icon: a gyroscope. Nothing else changed from 0.1.14.
+
 ## 0.1.14
 - Built from 0.1.12. The Bluetooth sending is exactly 0.1.12's again: the tighter packing from 0.1.13 is removed.
 - A hand held still no longer keeps the controls moving: a movement sends a new value only when it has really changed (about half a percent), and both ends of the range are always reached.

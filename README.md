@@ -1,10 +1,12 @@
+<img src="img/icon.png" width="96" alt="AXiS icon">
+
 # AXiS
 
 Your phone as an expressive MIDI controller. Tilt it, twist it, shake it, turn it to face north, east, south or west, or hold it screen-down and play without touching the screen. Every movement can be mapped to any MIDI parameter, on anything that takes MIDI.
 
 By **L'Cronx**. Licence: [PolyForm Noncommercial 1.0.0](LICENSE).
 
-**Status:** 0.1.14. Fully tested on an Akai Force (3.9.1) with an Android phone, 2026-12-19.
+**Status:** 0.1.15. Fully tested on an Akai Force (3.9.1) with an Android phone, 2026-12-19.
 
 <p>
 <img src="img/01-main.jpg" width="19%" alt="Main screen with a L'Cronx plugin preset">
@@ -318,6 +320,6 @@ AXiS only talks to devices on your home Wi-Fi (addresses 192.168.x.x, 10.x.x.x, 
 
 ## 12. Credits
 
-- Font: Nunito by The Nunito Project Authors, SIL Open Font License 1.1.
+- Font: Nunito by The Nunito Project Authors, SIL Open Font License 1.1 ([licence text](docs/OFL-Nunito.txt)).
 - Built with Flutter. Third-party packages (`path_provider`, `multicast_dns`) belong to their authors under their own licences.
 - The source code is not published. This repository holds the app's releases and its documentation.
