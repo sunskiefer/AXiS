@@ -1,9 +1,14 @@
-AXiS 0.1.12 (pre-release)
+AXiS 0.1.14 (pre-release)
 
-- AXiS-0.1.12-android.apk: the app for Android phones. Open it on the phone to install over the last version (presets kept).
-- AXiS-receiver-0.1.12-mpc-armv7.zip: optional, only for Wi-Fi straight into an Akai Force / MPC (MockbaMod). Bluetooth MIDI needs nothing installed.
+- AXiS-0.1.14-android.apk: the app for Android phones. Open it on the phone to install.
+- AXiS-receiver-0.1.14-mpc-armv7.zip: optional, only for Wi-Fi straight into an Akai Force / MPC (MockbaMod). Bluetooth MIDI needs nothing installed.
 
 Bluetooth MIDI into an Akai Force works from 0.1.9 (test note and notes confirmed on a Force, 2026-12-19).
+
+New in 0.1.14:
+- Built from 0.1.12: the Bluetooth sending is 0.1.12's again (0.1.13's tighter packing is removed).
+- A hand held still no longer keeps the controls moving; both ends of the range are always reached.
+- L'Cronx plugin presets: 0.1.12's dead zone, slightly less smoothing.
 
 New in 0.1.12:
 - Pairing is started from the app when a device connects unpaired, and CONNECT shows paired YES / NO / PAIRING NOW. The nudge never runs during pairing.

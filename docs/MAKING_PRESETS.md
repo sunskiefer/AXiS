@@ -2,7 +2,7 @@
 
 A preset is everything on one AXiS screen: which phone movements send which MIDI, the on-screen controls and their pages, and how motion turns on. You can have as many presets as you like. They are saved on the phone, and you can share them with anyone as a short piece of text.
 
-This guide covers AXiS 0.1.12. Every message number and channel is listed in [MIDI_MAP.md](MIDI_MAP.md).
+This guide covers AXiS 0.1.14. Every message number and channel is listed in [MIDI_MAP.md](MIDI_MAP.md).
 
 ## 1. Start from something
 

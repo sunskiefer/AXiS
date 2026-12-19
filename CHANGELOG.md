@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.1.14
+- Built from 0.1.12. The Bluetooth sending is exactly 0.1.12's again: the tighter packing from 0.1.13 is removed.
+- A hand held still no longer keeps the controls moving: a movement sends a new value only when it has really changed (about half a percent), and both ends of the range are always reached.
+- The L'Cronx plugin presets keep 0.1.12's dead zone (so rest stays centred) with slightly less smoothing, so they follow the hand a little faster.
+
+## 0.1.13
+- Faster response over Bluetooth: messages are packed tighter (running status), so twice as many parameter moves fit in each Bluetooth packet (nine times as many for plain CCs).
+- The L'Cronx plugin presets follow the hand more closely: less smoothing and a smaller dead zone. TUNING still sets this per movement.
+- Confirmed on an Akai Force (3.9.1) with LXRXXL BAZZLINE 0.2.11: the phone's movements move the plugin's knobs with no MIDI Learn.
+
 ## 0.1.12
 - Connection that worked for a minute and then dropped: when a device connects without a finished pairing, AXiS now starts the pairing itself from the open app, so the request is answered on the spot instead of timing out unseen. A finished pairing is what lets the other device recognise the phone again later.
 - The "look again" nudge never runs while pairing is in progress, and is available again on every new connection.
